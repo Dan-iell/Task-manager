@@ -251,11 +251,8 @@ body {
   text-decoration: line-through;
   color: #888; /* Optional: adds a faded look */
 }
-/* .task-item.completed .task-checkbox {
-  border-color: #28a745; /* Optional: Change checkbox border color 
-} */
 
 .task-item.completed .task-checkbox:checked {
-  background-color: #28a745; /* Change checkbox background when checked */
-  border-color: #28a745; /* Change checkbox border color when checked */
+  background-color: #28a745; 
+  border-color: #28a745;
 }
